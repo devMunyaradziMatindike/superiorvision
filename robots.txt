@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.superiorvisionrennovations.co.za/sitemap.xml
+
+# Disallow template/reference files
+User-agent: *
+Disallow: /generated-page-3.html
+Disallow: /generated-page-5.html
+Disallow: /generated-page-6.html
